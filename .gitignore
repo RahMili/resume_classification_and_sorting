@@ -1,0 +1,11 @@
+# AIDLC worktrees (used by /proceed for parallel session isolation)
+.worktrees/
+
+# AIDLC global REQ counter is at ~/.claude/.global-next-req (not per-project)
+# AIDLC local BUG counter (per-project state, not shared)
+.aidlc/.next-bug
+
+# Beads / Dolt files (added by bd init)
+.dolt/
+*.db
+.beads-credential-key

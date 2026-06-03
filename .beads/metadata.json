@@ -1,0 +1,8 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "server",
+  "dolt_database": "resume_classification_and_sorting",
+  "project_id": "95234e8c-c09e-4608-a7a1-56f0da45c93f",
+  "global_dolt_database": "beads_global"
+}
