@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+streamlit
+PyPDF2
+docx
+scikit-learn
+nltk
+pandas
