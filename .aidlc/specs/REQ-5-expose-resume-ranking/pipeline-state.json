@@ -1,0 +1,17 @@
+{
+  "req": "REQ-5",
+  "branch": "feat/REQ-5-expose-resume-ranking",
+  "startedAt": "2026-06-04T12:00:00Z",
+  "completed": true,
+  "currentPhase": 6,
+  "completedPhases": [0,1,2,3,4,5,6],
+  "phaseHistory": [
+    { "phase": 0, "name": "Create Worktree", "completedAt": "2026-06-04T12:00:00Z" },
+    { "phase": 1, "name": "Validate Spec", "completedAt": "2026-06-04T13:30:00Z" },
+    { "phase": 2, "name": "Architect & Break Into Tasks", "completedAt": "2026-06-04T14:15:00Z" },
+    { "phase": 3, "name": "Validate Architecture & Tasks", "completedAt": "2026-06-04T15:30:00Z" },
+    { "phase": 4, "name": "Implement", "completedAt": "2026-06-04T16:45:00Z" },
+    { "phase": 5, "name": "Verify (Reflect + Review)", "completedAt": "2026-06-04T17:30:00Z" },
+    { "phase": 6, "name": "Wrapup", "completedAt": "2026-06-04T18:30:00Z" }
+  ]
+}
